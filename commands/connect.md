@@ -1,0 +1,10 @@
+---
+description: Connect Shopify and check that it works
+argument-hint: [account name]
+---
+
+Connect this account to Porter: $ARGUMENTS
+
+Use the shopify-porter-setup skill. If it is already connected, say so. Otherwise give the sign-in link, wait for the user, and confirm that the account appears.
+
+Answer in the same language as the request above.
