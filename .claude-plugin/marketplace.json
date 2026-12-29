@@ -10,7 +10,7 @@
       "name": "porter-shopify",
       "displayName": "Shopify by Porter Metrics",
       "source": "./",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "Compare Shopify orders, sales and average order value over time. Separate changes in order volume from changes in how much customers spend per order.",
       "category": "marketing",
       "tags": [
