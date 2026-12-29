@@ -16,6 +16,7 @@ Know what moved your store's sales and act on it. Claude reads orders, products 
 
 - **Commands:** `connect`, `performance`, `audit`, `report`, `export`, `top-products`, `low-stock` and `new-product`.
 - **Skills:** shopify reporting, shopify audit and shopify store management, and Porter setup with blends, exports and reports.
+- **From Porter's skill gallery:** `landing-page-hero-section-writer`.
 - **Agents:** an analyst and a change reviewer. Neither of them changes anything.
 
 ## What it can do in your account
@@ -24,8 +25,8 @@ The plugin connects to Porter's server, which uses the official Shopify Admin AP
 
 - **Read** orders, customers, products, collections, discounts, stock and sales.
 - **Create** products, variants, collections, discounts and pages.
-- **Change** prices, stock, descriptions, status and pages, including publishing products to your store.
-- **Delete** variants. Products are archived rather than deleted, unless you ask for more. Deleting cannot be undone.
+- **Change** prices, stock, descriptions, status and pages, including publishing products to your store. When you ask for it, also edit customer records and close or cancel orders.
+- **Delete** variants. Products are archived, never deleted. Deleting cannot be undone.
 - **Create, change and delete** saved blends, scheduled exports and hosted reports in your Porter account.
 - **Write** to the Google Sheet or BigQuery table you choose for an export.
 - **Share** a report by link or by email with the people you name.
@@ -35,7 +36,7 @@ Claude asks before publishing, spending or deleting. You can keep approval on fo
 
 ## Data
 
-Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin runs no code on your computer and has no hooks. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
+Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
 
 ## Get started
 

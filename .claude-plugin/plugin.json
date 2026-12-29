@@ -1,7 +1,7 @@
 {
   "name": "porter-shopify",
   "displayName": "Shopify by Porter Metrics",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "LicenseRef-Proprietary",
   "description": "Compare Shopify orders, sales and average order value over time. Separate changes in order volume from changes in how much customers spend per order.",
   "author": {
